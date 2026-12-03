@@ -27,15 +27,16 @@ A aplicação segue um fluxo modular dividido em seis etapas com responsabilidad
 * Processamento de uma mensagem por execução, sem integração direta com aplicativos externos de mensagens ou calendários.
 * Datas relativas (como *"amanhã"* ou *"sexta-feira"*) são extraídas conforme escritas no texto, sem conversão automática para datas absolutas do calendário.
 
+## Vídeo de Demonstração
+
+* **Link do vídeo (YouTube - Não listado):** `[https://www.youtube.com/watch?v=mlDRZraRc9o]`
+
 ## Requisitos e Instalação
 
 * **Python:** 3.11 ou superior (desenvolvido e testado no Python 3.13).
 * **Bibliotecas principais:** `google-genai` e `python-dotenv`.
 
 * 
-## Vídeo de Demonstração
-
-* **Link do vídeo (YouTube - Não listado):** `[https://www.youtube.com/watch?v=mlDRZraRc9o]`
 Passo a passo para instalar em um ambiente limpo:
 
 ```bash
