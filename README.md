@@ -47,3 +47,7 @@ source venv/Scripts/activate
 source venv/bin/activate
 
 pip install -r requirements.txt
+
+## Vídeo de Demonstração
+
+* **Link do vídeo (YouTube - Não listado):** `[https://www.youtube.com/watch?v=mlDRZraRc9o]`
