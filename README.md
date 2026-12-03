@@ -32,6 +32,10 @@ A aplicação segue um fluxo modular dividido em seis etapas com responsabilidad
 * **Python:** 3.11 ou superior (desenvolvido e testado no Python 3.13).
 * **Bibliotecas principais:** `google-genai` e `python-dotenv`.
 
+* 
+## Vídeo de Demonstração
+
+* **Link do vídeo (YouTube - Não listado):** `[https://www.youtube.com/watch?v=mlDRZraRc9o]`
 Passo a passo para instalar em um ambiente limpo:
 
 ```bash
@@ -48,6 +52,6 @@ source venv/bin/activate
 
 pip install -r requirements.txt
 
-## Vídeo de Demonstração
 
-* **Link do vídeo (YouTube - Não listado):** `[https://www.youtube.com/watch?v=mlDRZraRc9o]`
+
+
